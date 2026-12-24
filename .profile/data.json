@@ -1,8 +1,8 @@
 {
- "key": "752215fd",
+ "key": "7ae06895",
  "stars": 1,
- "contributions": 82,
- "repos": 13,
+ "contributions": 84,
+ "repos": 14,
  "followers": 6,
  "languages": [
   [
@@ -127,7 +127,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 24,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [
@@ -157,6 +157,15 @@
    "text": "Guided Mastery is an Agent Skill for Codex and Claude that helps students complete Tomorrow School assignments independently through lessons, mini-tasks, hints, code review, debugging, and defense practice.",
    "fork": false,
    "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "luau-learning",
+   "url": "https://github.com/lowqrst/luau-learning",
+   "text": "I will learn Luau for scripting roblox games",
+   "fork": false,
+   "stars": 0,
    "language": null,
    "topics": []
   },
